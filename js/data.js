@@ -745,6 +745,18 @@ var data = {
 			hidden: false
 		},
 		{
+			src: ["https://cdn.imgchest.com/files/773419eea87c.png", "https://cdn.imgchest.com/files/87ba2acab56f.png"],
+			thumbnail: "https://cdn.imgchest.com/files/f2e1b478f08d.png",
+			title: "Creidne takes on both Dozel twins",
+			artist: "Ari-El",
+			artist_url: "https://x.com/ahri_el90",
+			art_url: "https://x.com/ahri_el90/status/2119509370111430971?a=4srL5JkiZ2npjQ889jo&s=20",
+			desc: "",
+			date_str: "November 2026",
+			tags: ["fire_emblem", "other_character", "nsfw"],
+			hidden: false
+		},
+		{
 			src: ["https://cdn.imgchest.com/files/k739cln95x7.png", "https://cdn.imgchest.com/files/w7w6c8mlnby.png", "https://cdn.imgchest.com/files/wye3ckpaox4.png", "https://cdn.imgchest.com/files/g4z9c28o337.png"],
 			thumbnail: "https://cdn.imgchest.com/files/d7ogc985p6y.png",
 			title: "Wild Princess, Larcei",
@@ -2785,6 +2797,18 @@ var data = {
 			hidden: false
 		},
 		{
+			src: ["https://cdn.imgchest.com/files/93287d180699.png"],
+			thumbnail: "https://cdn.imgchest.com/files/1864fcae6d60.png",
+			title: "Tialla after her C-Support with Theodora 😫",
+			artist: "Decox",
+			artist_url: "https://x.com/decoxart",
+			art_url: "https://x.com/MrTD2020/status/2119546931735302528?a=-enAIH_VuCl5n_2a_iQ&s=20",
+			desc: "",
+			date_str: "November 2026",
+			tags: ["fire_emblem", "other_character", "nsfw"],
+			hidden: false
+		},
+		{
 			src: ["https://cdn.imgchest.com/files/k739ck588x7.jpg"],
 			thumbnail: "https://cdn.imgchest.com/files/myd5cm3ox24.jpg",
 			title: "Making new crusaders at the Scion Festival",
@@ -2965,6 +2989,18 @@ var data = {
 			hidden: false
 		},
 		{
+			src: ["https://cdn.imgchest.com/files/4299c53413d0.jpg"],
+			thumbnail: "https://cdn.imgchest.com/files/4fa42732f81d.jpg",
+			title: "Inyoni is a bit shy... 😳",
+			artist: "RykerVelkar",
+			artist_url: "https://x.com/RykerVelkarNSFW",
+			art_url: "https://x.com/MrTD2020/status/2118025628767445425?a=zNd9k44BK6R2ZVCj5eY&s=20",
+			desc: "",
+			date_str: "November 2026",
+			tags: ["fire_emblem", "other_character", "nsfw"],
+			hidden: false
+		},
+		{
 			src: ["https://cdn.imgchest.com/files/345xc83zkg7.png"],
 			thumbnail: "https://cdn.imgchest.com/files/g4z9c9ra837.png",
 			title: "Larcei & Seliph handjob",
@@ -3034,6 +3070,18 @@ var data = {
 			desc: "",
 			date_str: "February 2025",
 			tags: ["fire_emblem", "larcei", "seliph", "nsfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/553d94ce5b48.jpg", "https://cdn.imgchest.com/files/03aa8363aeef.jpg"],
+			thumbnail: "https://cdn.imgchest.com/files/efb60f6abdbc.png",
+			title: "Five was never enough~ 💞",
+			artist: "Eltonel",
+			artist_url: "https://x.com/EltonelArts",
+			art_url: "https://x.com/MrTD2020/status/2119111391030530476?a=dfx4WJ1qbjIB8UHLTL4&s=20",
+			desc: "",
+			date_str: "November 2026",
+			tags: ["fire_emblem", "larcei", "seliph", "selia", "nsfw"],
 			hidden: false
 		},
 		{
@@ -7266,11 +7314,23 @@ var data = {
 			thumbnail: "https://cdn.imgchest.com/files/l7lxcq8xwj7.png",
 			title: "Seliph's meal",
 			artist: "Myahogao",
-			artist_url: "https://x.com/MahoMalice",
+			artist_url: "https://x.com/mimi_doomi",
 			art_url: "https://x.com/MahoMalice/status/1750554695943545100",
 			desc: "",
 			date_str: "January 2024",
 			tags: ["fire_emblem", "larcei", "seliph", "nsfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/a59d09482b41.png", "https://cdn.imgchest.com/files/04b3d32ff627.png"],
+			thumbnail: "https://cdn.imgchest.com/files/3861a431dadf.png",
+			title: "A sterling arrangement of cheese from a sterling knight! 🧀",
+			artist: "Myahogao",
+			artist_url: "https://x.com/mimi_doomi",
+			art_url: "https://x.com/mimi_doomi/status/2119462502459445319?a=3ArA5GargeBtbdyDn-o&s=20",
+			desc: "",
+			date_str: "November 2026",
+			tags: ["fire_emblem", "other_character", "nsfw"],
 			hidden: false
 		},
 		{
@@ -7883,6 +7943,18 @@ var data = {
 			desc: "",
 			date_str: "July 2026",
 			tags: ["other_series", "other_character", "nsfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/d8892238655a.png"],
+			thumbnail: "https://cdn.imgchest.com/files/0102933a4a36.png",
+			title: "Do you remember what Larcei & Seliph do on rainy days? 🧐",
+			artist: "Orlek",
+			artist_url: "https://x.com/Oppmann_",
+			art_url: "https://x.com/Orlek_",
+			desc: "",
+			date_str: "November 2026",
+			tags: ["fire_emblem", "larcei", "seliph", "sfw"],
 			hidden: false
 		},
 		{
@@ -8942,6 +9014,18 @@ var data = {
 			hidden: false
 		},
 		{
+			src: ["https://cdn.imgchest.com/files/fbd66b091aed.png"],
+			thumbnail: "https://cdn.imgchest.com/files/00d05e35bf26.png",
+			title: "Cai & Theodora have the thermae to themselves today. What will they do? 💞",
+			artist: "Redkite",
+			artist_url: "https://x.com/RedKite333",
+			art_url: "https://x.com/RedKite333/status/2120271342247522752?a=Ci9jAzhXCaccddpdUhI&s=20",
+			desc: "",
+			date_str: "November 2026",
+			tags: ["fire_emblem", "other_character", "nsfw"],
+			hidden: false
+		},
+		{
 			src: ["https://cdn.imgchest.com/files/a3f96b89161a.png"],
 			thumbnail: "https://cdn.imgchest.com/files/a729ab429b1b.png",
 			title: "In another world, Larcei & Seliph frolic through the blooming flower fields in the springtime.💐",
@@ -9490,6 +9574,18 @@ var data = {
 			art_url: "https://x.com/seiosArt/status/2030455144458957156?s=20",
 			desc: "",
 			date_str: "March 2026",
+			tags: ["fire_emblem", "larcei", "ayra", "seliph", "other_character", "nsfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/b96d5cb57a6b.png"],
+			thumbnail: "https://cdn.imgchest.com/files/e0b722425a3f.png",
+			title: "Mommy & Daughter Quality Time 2",
+			artist: "Seios",
+			artist_url: "https://x.com/seiosArt",
+			art_url: "https://x.com/seiosArt/status/2119178149430956292?a=5dwb-ss8HWVv-L0GuSg&s=20",
+			desc: "",
+			date_str: "November 2026",
 			tags: ["fire_emblem", "larcei", "ayra", "seliph", "other_character", "nsfw"],
 			hidden: false
 		},
@@ -11195,6 +11291,18 @@ var data = {
 			desc: "",
 			date_str: "September 2026",
 			tags: ["other_series", "other_character", "nsfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/1255e1aa58bc.png", "https://cdn.imgchest.com/files/36c4fbb5bff4.png", "https://cdn.imgchest.com/files/90ffecdc48c1.png", "https://cdn.imgchest.com/files/a72b850be689.png"],
+			thumbnail: "https://cdn.imgchest.com/files/8ac89aa9cb97.png",
+			title: "Larcei & Cherie on November's cover of \"We Love Tomboys!\" ✨",
+			artist: "Yukinyando",
+			artist_url: "https://x.com/Yukinyando",
+			art_url: "https://x.com/MrTD2020/status/2116922026166546574?a=10bgEx7gRJMKZz6j_Q4&s=20",
+			desc: "\(Not a real magazine 😭\)",
+			date_str: "November 2026",
+			tags: ["fire_emblem", "other_series", "other_character", "larcei", "nsfw"],
 			hidden: false
 		},
 		{

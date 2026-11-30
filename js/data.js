@@ -229,6 +229,18 @@ var data = {
 			hidden: false
 		},
 		{
+			src: ["https://cdn.imgchest.com/files/651506f3972f.png"],
+			thumbnail: "https://cdn.imgchest.com/files/bd22cd6a48da.png",
+			title: "You have Selia's attention. 🤔",
+			artist: "aimermermer",
+			artist_url: "https://x.com/aimermermer",
+			art_url: "https://x.com/aimermermer/status/2125560146428563663?a=vXoQ2pWb4Lx7zG9WpoE&s=20",
+			desc: "",
+			date_str: "November 2026",
+			tags: ["fire_emblem", "selia", "sfw"],
+			hidden: false
+		},
+		{
 			src: ["https://cdn.imgchest.com/files/yrgcna5aql4.png"],
 			thumbnail: "https://cdn.imgchest.com/files/yq9c32nmpq4.png",
 			title: "A sweet day at the beach with Larcei and Seliph!",
@@ -574,6 +586,18 @@ var data = {
 			desc: "",
 			date_str: "June 2026",
 			tags: ["fire_emblem", "larcei", "seliph", "sfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/3f2e7eba82ab.png"],
+			thumbnail: "https://cdn.imgchest.com/files/66624801ac88.png",
+			title: "Halvin is experimenting with ways to entertain her audience 😳",
+			artist: "Anander",
+			artist_url: "https://x.com/Anander0",
+			art_url: "https://x.com/MrTD2020/status/2125006837607239709",
+			desc: "",
+			date_str: "November 2026",
+			tags: ["fire_emblem", "other_character", "nsfw"],
 			hidden: false
 		},
 		{
@@ -1198,6 +1222,18 @@ var data = {
 			desc: "",
 			date_str: "November 2025",
 			tags: ["other_series", "other_character", "nsfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/cfc5ff85a415.png"],
+			thumbnail: "https://cdn.imgchest.com/files/2beff9c2d6c1.png",
+			title: "What Talimun is going to wake up to in his A support with Fianna",
+			artist: "Atramada",
+			artist_url: "https://twitter.com/Atramada1",
+			art_url: "https://x.com/Atramada1/status/2124689031762153513",
+			desc: "",
+			date_str: "November 2026",
+			tags: ["fire_emblem", "other_character", "nsfw"],
 			hidden: false
 		},
 		{
@@ -2802,7 +2838,19 @@ var data = {
 			title: "Tialla after her C-Support with Theodora 😫",
 			artist: "Decox",
 			artist_url: "https://x.com/decoxart",
-			art_url: "https://x.com/MrTD2020/status/2119546931735302528?a=-enAIH_VuCl5n_2a_iQ&s=20",
+			art_url: "https://x.com/MrTD2020/status/2119546931735302528",
+			desc: "",
+			date_str: "November 2026",
+			tags: ["fire_emblem", "other_character", "nsfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/de1348411976.png", "https://cdn.imgchest.com/files/f67ca247af98.png"],
+			thumbnail: "https://cdn.imgchest.com/files/6bc0c6ad47c2.png",
+			title: "Ninae says that this ritual makes the spirits very happy. 🤥",
+			artist: "Decox",
+			artist_url: "https://x.com/decoxart",
+			art_url: "https://x.com/MrTD2020/status/2123981011419869345",
 			desc: "",
 			date_str: "November 2026",
 			tags: ["fire_emblem", "other_character", "nsfw"],
@@ -7142,6 +7190,18 @@ var data = {
 			hidden: false
 		},
 		{
+			src: ["https://cdn.imgchest.com/files/1a03451322d8.jpg"],
+			thumbnail: "https://cdn.imgchest.com/files/ebd6fe5d5198.jpg",
+			title: "Selia has got you in her sights ✨",
+			artist: "Momdy",
+			artist_url: "https://x.com/talesshinja",
+			art_url: "https://x.com/MrTalkingDino/status/2123099550319779976?a=bzgRO_SdAS_kfEZmeXo&s=20",
+			desc: "",
+			date_str: "November 2026",
+			tags: ["fire_emblem", "selia", "sfw"],
+			hidden: false
+		},
+		{
 			src: ["https://cdn.imgchest.com/files/be77cab0f0a5.png", "https://cdn.imgchest.com/files/c9f401b3626f.png"],
 			thumbnail: "https://cdn.imgchest.com/files/a22b463d9fc7.png",
 			title: "Selia twinkles with the light of the stars! ✨",
@@ -7546,7 +7606,19 @@ var data = {
 			art_url: "https://x.com/MrTD2020/status/2116200433001840954",
 			desc: "",
 			date_str: "October 2026",
-			tags: ["fire_emblem", "larcei", "seliph", "nsfw"],
+			tags: ["other_series", "other_character", "nsfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/06ea4c63db9c.png"],
+			thumbnail: "https://cdn.imgchest.com/files/dd2b6b797d55.png",
+			title: "Canonically has the biggest boobs in Bleach ☝️🤓",
+			artist: "Nextoad",
+			artist_url: "https://x.com/nextoad2",
+			art_url: "https://x.com/nextoad2/status/2124559930891862272",
+			desc: "",
+			date_str: "November 2026",
+			tags: ["other_series", "other_character", "nsfw"],
 			hidden: false
 		},
 		{
@@ -8078,6 +8150,18 @@ var data = {
 			hidden: false
 		},
 		{
+			src: ["https://cdn.imgchest.com/files/a16fbafd67ef.jpg", "https://cdn.imgchest.com/files/1ced192aaed0.jpg"],
+			thumbnail: "https://cdn.imgchest.com/files/7cdaf1c35251.jpg",
+			title: "Important war councils happening in Part 2 💦",
+			artist: "Pala",
+			artist_url: "https://x.com/lewdpala",
+			art_url: "https://x.com/MrTD2020/status/2127100888569557046",
+			desc: "",
+			date_str: "November 2026",
+			tags: ["fire_emblem", "other_character", "nsfw"],
+			hidden: false
+		},
+		{
 			src: ["https://cdn.imgchest.com/files/77140880db9f.png"],
 			thumbnail: "https://cdn.imgchest.com/files/37435abe1e4f.png",
 			title: "Seeing stars at the beach~ ⭐️",
@@ -8507,6 +8591,18 @@ var data = {
 			desc: "",
 			date_str: "July 2021",
 			tags: ["fire_emblem", "larcei", "nsfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/ae4b13718484.png"],
+			thumbnail: "https://cdn.imgchest.com/files/236a18203a1a.png",
+			title: "Attend to your queen! 🥺",
+			artist: "Primabz",
+			artist_url: "https://x.com/Primabz_",
+			art_url: "https://x.com/Primabz_/status/2124998930505285658",
+			desc: "",
+			date_str: "November 2026",
+			tags: ["fire_emblem", "other_character", "nsfw"],
 			hidden: false
 		},
 		{

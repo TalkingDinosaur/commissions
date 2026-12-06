@@ -4585,15 +4585,39 @@ var data = {
 			hidden: false
 		},
 		{
+			src: ["https://cdn.imgchest.com/files/b11dcd1c3404.png"],
+			thumbnail: "https://cdn.imgchest.com/files/82b19cb7a0b7.png",
+			title: "The view on this beach is great! 🏖️",
+			artist: "Kotori",
+			artist_url: "https://x.com/KOTHULUv1",
+			art_url: "https://x.com/MrTD2020/status/2129023689920520514?a=zT1kH-GG7mcLkYvm2JE&s=20",
+			desc: "",
+			date_str: "December 2026",
+			tags: ["fire_emblem", "larcei", "seliph", "nsfw"],
+			hidden: false
+		},
+		{
 			src: ["https://cdn.imgchest.com/files/7kzca9z2om7.png"],
 			thumbnail: "https://cdn.imgchest.com/files/7lxcpjkzbn7.png",
-			title: "Seliph & Larcei splashing around at the beach! ",
+			title: "Seliph & Larcei splashing around at the beach!",
 			artist: "Kousetu0506",
 			artist_url: "https://x.com/kousetu0506",
 			art_url: "https://x.com/kousetu0506/status/1909219919981433313",
 			desc: "",
 			date_str: "April 2025",
 			tags: ["fire_emblem", "larcei", "seliph", "sfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/977000c36b5e.png"],
+			thumbnail: "https://cdn.imgchest.com/files/5a113a514a83.png",
+			title: "Holding hands at the end of the underworld 💞",
+			artist: "Kryomax",
+			artist_url: "https://x.com/kryomax_",
+			art_url: "https://x.com/kryomax_/status/2127751545353814110?a=O06mvJVCPXugmat1b7Y&s=20",
+			desc: "",
+			date_str: "December 2026",
+			tags: ["fire_emblem", "other_character", "sfw"],
 			hidden: false
 		},
 		{
@@ -5842,6 +5866,18 @@ var data = {
 			art_url: "https://x.com/MrTalkingDino/status/1961467016986194119",
 			desc: "Gift for a friend.",
 			date_str: "August 2025",
+			tags: ["fire_emblem", "larcei", "seliph", "sfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/23a69fa87d2b.png"],
+			thumbnail: "https://cdn.imgchest.com/files/33689a046432.png",
+			title: "To our future together~ 🎊",
+			artist: "Madras",
+			artist_url: "https://x.com/theOtherMadras",
+			art_url: "https://x.com/MrTalkingDino/status/2128173429300068682?a=KSiQjvXxspswDP-roNE&s=20",
+			desc: "",
+			date_str: "December 2026",
 			tags: ["fire_emblem", "larcei", "seliph", "sfw"],
 			hidden: false
 		},
@@ -8399,6 +8435,18 @@ var data = {
 			desc: "",
 			date_str: "July 2026",
 			tags: ["fire_emblem", "other_character", "sfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/78e9118866d0.jpg"],
+			thumbnail: "https://cdn.imgchest.com/files/62a096439d55.jpg",
+			title: "The \"Pullout King\"",
+			artist: "Pasquale",
+			artist_url: "https://x.com/dekura_",
+			art_url: "https://x.com/dekura_/status/2128737298061619331?a=0UbIhgj79anVavlQHGc&s=20",
+			desc: "",
+			date_str: "December 2026",
+			tags: ["fire_emblem", "larcei", "seliph", "selia", "other_character", "sfw"],
 			hidden: false
 		},
 		{

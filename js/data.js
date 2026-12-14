@@ -9,7 +9,7 @@ var data = {
 			art_url: null,
 			desc: "Do not delete this. You can use this to set the order the tags show up in the dropdown.",
 			date_str: "Beginning of Time",
-			tags: ["fire_emblem", "porkymon", "rune_factory", "other_series", "larcei", "seliph", "selia", "patty", "shannan", "lana", "scathach", "julia", "ayra", "fir", "peri", "hel", "thrasir", "ganglot", "embla", "hex_maniac", "other_character", "doujin", "animation", "sfw", "nsfw"],
+			tags: ["fire_emblem", "porkymon", "rune_factory", "other_series", "larcei", "seliph", "selia", "patty", "shannan", "lana", "scathach", "julia", "ayra", "theodora", "cai", "fir", "peri", "hel", "thrasir", "ganglot", "embla", "hex_maniac", "other_character", "doujin", "animation", "sfw", "nsfw"],
 			hidden: true
 		},
 		{
@@ -285,6 +285,18 @@ var data = {
 			art_url: "https://x.com/__AlDorian/status/1971234780315570439",
 			desc: "",
 			date_str: "September 2025",
+			tags: ["fire_emblem", "larcei", "nsfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/b2f6adc2a717.jpg"],
+			thumbnail: "https://cdn.imgchest.com/files/f0190d0f5e06.jpg",
+			title: "Ready anytime~",
+			artist: "AMLOgamer",
+			artist_url: "https://x.com/AMLO_ver",
+			art_url: "https://x.com/AMLO_ver/status/2130452366772072638?a=FeES1_ZP372Sjxj8RJg&s=20",
+			desc: "",
+			date_str: "December 2026",
 			tags: ["fire_emblem", "larcei", "nsfw"],
 			hidden: false
 		},
@@ -2854,6 +2866,18 @@ var data = {
 			desc: "",
 			date_str: "November 2026",
 			tags: ["fire_emblem", "other_character", "nsfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/fffe2a08743c.png"],
+			thumbnail: "https://cdn.imgchest.com/files/e8c486eca958.png",
+			title: "A break in-between the Heroic Games 💦",
+			artist: "Decox",
+			artist_url: "https://x.com/decoxart",
+			art_url: "https://x.com/MrTD2020/status/2132173047943848297?a=8CYJkd9Cld7rII7NnwU&s=20",
+			desc: "",
+			date_str: "December 2026",
+			tags: ["fire_emblem", "theodora", "cai", "nsfw"],
 			hidden: false
 		},
 		{
@@ -7660,13 +7684,25 @@ var data = {
 		{
 			src: ["https://cdn.imgchest.com/files/fd2a082f8f0a.jpg"],
 			thumbnail: "https://cdn.imgchest.com/files/f81773e6363e.jpg",
-			title: "Selia in the style of Skullgirls! ",
+			title: "Selia in the style of Skullgirls!",
 			artist: "NiboonSkull",
 			artist_url: "https://x.com/NiboonSkull",
 			art_url: "https://x.com/NiboonSkull/status/1982209553082069488",
 			desc: "",
 			date_str: "October 2025",
 			tags: ["fire_emblem", "selia", "sfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/bed5be266c0c.png"],
+			thumbnail: "https://cdn.imgchest.com/files/3e55cbee4bbb.png",
+			title: "Lounging queen of Saramis",
+			artist: "Nico_Artoo",
+			artist_url: "https://x.com/Nico_Artooo",
+			art_url: "https://x.com/MrTD2020/status/2131811851956793612?a=LAeqcmhyxQj8MBL9z-o&s=20",
+			desc: "",
+			date_str: "December 2026",
+			tags: ["fire_emblem", "theodora", "nsfw"],
 			hidden: false
 		},
 		{
@@ -7702,7 +7738,19 @@ var data = {
 			art_url: "https://x.com/MrTalkingDino/status/1993003761028223323?s=20",
 			desc: "",
 			date_str: "November 2025",
-			tags: ["fire_emblem", "other_character", "larcei", "seliph", "sfw"],
+			tags: ["fire_emblem", "ayra", "larcei", "seliph", "sfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/1f7f9f28887a.png"],
+			thumbnail: "https://cdn.imgchest.com/files/160d7b79f0da.png",
+			title: "Morning merriment with Larcei 💕",
+			artist: "Nisego",
+			artist_url: "https://x.com/nisegoworks",
+			art_url: "https://x.com/nisegoworks/status/2129747743627182301?a=-IrAYPqPZSKtYMbAhiE&s=20",
+			desc: "",
+			date_str: "December 2026",
+			tags: ["fire_emblem", "larcei", "seliph", "sfw"],
 			hidden: false
 		},
 		{
@@ -7763,6 +7811,18 @@ var data = {
 			desc: "",
 			date_str: "March 2023",
 			tags: ["rune_factory", "other_character", "nsfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/c11cd41f6573.png", "https://cdn.imgchest.com/files/be4c64dbb467.png"],
+			thumbnail: "https://cdn.imgchest.com/files/1f623287fadd.png",
+			title: "Larcei & Seliph plushies for your everyday photo ops! 💞",
+			artist: "o1xo0_0ox1o",
+			artist_url: "https://vgen.co/o1xo0_0ox1o",
+			art_url: "https://x.com/MrTalkingDino/status/2130546011617755315?a=zDyr7MIHR4Kz1EMyA6g&s=20",
+			desc: "\(Chiikawa for scale\)",
+			date_str: "December 2026",
+			tags: ["fire_emblem", "larcei", "seliph", "sfw"],
 			hidden: false
 		},
 		{
@@ -9734,6 +9794,18 @@ var data = {
 			hidden: false
 		},
 		{
+			src: ["https://cdn.imgchest.com/files/9e46405a40d9.png"],
+			thumbnail: "https://cdn.imgchest.com/files/a990b8cf7961.png",
+			title: "Cai receiving the \"warmest welcome\" that Theodora promised him.",
+			artist: "Seios",
+			artist_url: "https://x.com/seiosArt",
+			art_url: "https://x.com/seiosArt/status/2131918629726048682?s=20",
+			desc: "",
+			date_str: "December 2026",
+			tags: ["fire_emblem", "theodora", "cai", "nsfw"],
+			hidden: false
+		},
+		{
 			src: ["https://cdn.imgchest.com/files/l4nec9jrj54.png", "https://cdn.imgchest.com/files/p7bwcmvqvd7.png", "https://cdn.imgchest.com/files/w7pjcl8j8k7.png"],
 			thumbnail: "https://cdn.imgchest.com/files/84jdcanoqp4.png",
 			title: "Peri likes you",
@@ -10259,6 +10331,18 @@ var data = {
 			desc: "This comm was inspired by one of the sketches from FE4's production.",
 			date_str: "Septemeber 2024",
 			tags: ["fire_emblem", "seliph", "other_character", "sfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/6dbcb60dd8de.png", "https://cdn.imgchest.com/files/877382172b1b.png"],
+			thumbnail: "https://cdn.imgchest.com/files/b932199f3d01.png",
+			title: "Draped in love~ 💦",
+			artist: "Tackery",
+			artist_url: "https://x.com/Tackery_Art",
+			art_url: "https://x.com/Tackery_Art/status/2132298243535241707?s=20",
+			desc: "",
+			date_str: "December 2026",
+			tags: ["fire_emblem", "seliph", "larcei", "nsfw"],
 			hidden: false
 		},
 		{
@@ -11450,6 +11534,18 @@ var data = {
 			hidden: false
 		},
 		{
+			src: ["https://cdn.imgchest.com/files/7652a4e0ff6a.png"],
+			thumbnail: "https://cdn.imgchest.com/files/a62e47b41578.png",
+			title: "Cleaning his sword~ ❤️",
+			artist: "Yukinyando",
+			artist_url: "https://x.com/Yukinyando",
+			art_url: "https://x.com/MrTD2020/status/2131631018411245575?a=cMoZp7jiHwdsyHc65j0&s=20",
+			desc: "",
+			date_str: "December 2026",
+			tags: ["fire_emblem", "larcei", "seliph", "nsfw"],
+			hidden: false
+		},
+		{
 			src: ["https://cdn.imgchest.com/files/pyvdc3dgpey.png"],
 			thumbnail: "https://cdn.imgchest.com/files/k739cq6j5d7.png",
 			title: "I'm stuck in the window!",
@@ -11771,6 +11867,18 @@ var data = {
 			desc: "",
 			date_str: "November 2021",
 			tags: ["fire_emblem", "larcei", "ayra", "nsfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/fb3df44f1a4e.png"],
+			thumbnail: "https://cdn.imgchest.com/files/50d70e703151.png",
+			title: "Come and taste Isaach's finest~ 😛",
+			artist: "Zoruyoung",
+			artist_url: "https://x.com/Zoruyoung",
+			art_url: "https://x.com/MrTD2020/status/2131165613800513733?a=WDmGCiqlpPACohDXsIk&s=20",
+			desc: "",
+			date_str: "December 2026",
+			tags: ["fire_emblem", "larcei", "nsfw"],
 			hidden: false
 		},
 		{

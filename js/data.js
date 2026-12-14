@@ -2313,7 +2313,7 @@ var data = {
 			art_url: "https://x.com/Danderfull_/status/2111496663294714191?s=20",
 			desc: "",
 			date_str: "October 2026",
-			tags: ["fire_emblem", "other_character", "nsfw"],
+			tags: ["fire_emblem", "theodora", "nsfw"],
 			hidden: false
 		},
 		{
@@ -2853,7 +2853,7 @@ var data = {
 			art_url: "https://x.com/MrTD2020/status/2119546931735302528",
 			desc: "",
 			date_str: "November 2026",
-			tags: ["fire_emblem", "other_character", "nsfw"],
+			tags: ["fire_emblem", "other_character", "theodora", "cai", "nsfw"],
 			hidden: false
 		},
 		{
@@ -7857,7 +7857,7 @@ var data = {
 			artist_url: "https://x.com/Odatakai",
 			art_url: "https://x.com/Odatakai/status/1492913505003048963",
 			desc: "Collab with a friend",
-			date_str: "",
+			date_str: "February 2022",
 			tags: ["fire_emblem", "larcei", "ayra", "other_character", "nsfw"],
 			hidden: false
 		},
@@ -8710,7 +8710,7 @@ var data = {
 			art_url: "https://x.com/Primabz_/status/2124998930505285658",
 			desc: "",
 			date_str: "November 2026",
-			tags: ["fire_emblem", "other_character", "nsfw"],
+			tags: ["fire_emblem", "theodora", "nsfw"],
 			hidden: false
 		},
 		{
@@ -9226,7 +9226,7 @@ var data = {
 			art_url: "https://x.com/RedKite333/status/2120271342247522752?a=Ci9jAzhXCaccddpdUhI&s=20",
 			desc: "",
 			date_str: "November 2026",
-			tags: ["fire_emblem", "other_character", "nsfw"],
+			tags: ["fire_emblem", "theodora", "cai", "nsfw"],
 			hidden: false
 		},
 		{

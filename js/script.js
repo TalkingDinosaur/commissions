@@ -257,6 +257,8 @@ function translateWord(word) {
 		scathach: "Scathach",
 		julia: "Julia",
 		ayra: "Ayra",
+		theodora: "Theodora",
+		cai: "Cai",
 		fir: "Fir",
 		peri: "Peri",
 		hel: "Hel",

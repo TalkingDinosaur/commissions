@@ -7750,7 +7750,7 @@ var data = {
 			art_url: "https://x.com/nisegoworks/status/2129747743627182301?a=-IrAYPqPZSKtYMbAhiE&s=20",
 			desc: "",
 			date_str: "December 2026",
-			tags: ["fire_emblem", "larcei", "seliph", "sfw"],
+			tags: ["fire_emblem", "larcei", "seliph", "nsfw"],
 			hidden: false
 		},
 		{

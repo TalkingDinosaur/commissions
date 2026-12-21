@@ -831,7 +831,7 @@ var data = {
 		{
 			src: ["https://cdn.imgchest.com/files/3101479428e3.png", "https://cdn.imgchest.com/files/fd032da4dbc0.png", "https://cdn.imgchest.com/files/9239876b621c.png", "https://cdn.imgchest.com/files/e636f59c8be3.png", "https://cdn.imgchest.com/files/822ff278561d.png", "https://cdn.imgchest.com/files/d4679f0bc5c9.png", "https://cdn.imgchest.com/files/e0477671c092.png", "https://cdn.imgchest.com/files/c02a22931546.png"],
 			thumbnail: "https://cdn.imgchest.com/files/eda7211a91ae.png",
-			title: "",
+			title: "While Amuro and Char are busy killing each other over their competing ideals for humanity, Sayla is busy working on her double tan. 😎",
 			artist: "Arikawa44",
 			artist_url: "https://x.com/arikawa44",
 			art_url: "https://x.com/MrTD2020/status/2134455420760834146?a=tLwf8DwoQWCeS-65pV0&s=20",

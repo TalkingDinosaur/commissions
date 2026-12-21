@@ -829,6 +829,18 @@ var data = {
 			hidden: false
 		},
 		{
+			src: ["https://cdn.imgchest.com/files/3101479428e3.png", "https://cdn.imgchest.com/files/fd032da4dbc0.png", "https://cdn.imgchest.com/files/9239876b621c.png", "https://cdn.imgchest.com/files/e636f59c8be3.png", "https://cdn.imgchest.com/files/822ff278561d.png", "https://cdn.imgchest.com/files/d4679f0bc5c9.png", "https://cdn.imgchest.com/files/e0477671c092.png", "https://cdn.imgchest.com/files/c02a22931546.png"],
+			thumbnail: "https://cdn.imgchest.com/files/eda7211a91ae.png",
+			title: "",
+			artist: "Arikawa44",
+			artist_url: "https://x.com/arikawa44",
+			art_url: "https://x.com/MrTD2020/status/2134455420760834146?a=tLwf8DwoQWCeS-65pV0&s=20",
+			desc: "",
+			date_str: "December 2026",
+			tags: ["other_series", "other_character", "nsfw"],
+			hidden: false
+		},
+		{
 			src: ["https://cdn.imgchest.com/files/my8xc8ojnz4.png"],
 			thumbnail: "https://cdn.imgchest.com/files/l4nec59n6q4.png",
 			title: "Larcei keeping the kids warm",
@@ -4693,6 +4705,18 @@ var data = {
 			hidden: false
 		},
 		{
+			src: ["https://cdn.imgchest.com/files/9bf472a0f487.png"],
+			thumbnail: "https://cdn.imgchest.com/files/56efcf75ca67.png",
+			title: "Selia's soft smile 😊",
+			artist: "kuzunohaw",
+			artist_url: "https://x.com/kuzunohaw",
+			art_url: "https://x.com/MrTalkingDino/status/2133242684525658362",
+			desc: "",
+			date_str: "December 2026",
+			tags: ["fire_emblem", "selia", "sfw"],
+			hidden: false
+		},
+		{
 			src: ["https://cdn.imgchest.com/files/pyq9cld6me4.png"],
 			thumbnail: "https://cdn.imgchest.com/files/g4z9czed5j7.png",
 			title: "Larcei giving Seliph some hints",
@@ -4834,6 +4858,18 @@ var data = {
 			desc: "",
 			date_str: "September 2024",
 			tags: ["fire_emblem", "larcei", "seliph", "sfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/e699fd5fc87b.jpg"],
+			thumbnail: "https://cdn.imgchest.com/files/ff9503bf0f8e.jpg",
+			title: "Jacinthe diving amongst deep sea Pokemon!",
+			artist: "lechr0880",
+			artist_url: "https://x.com/lechr0880",
+			art_url: "https://x.com/MrTD2020/status/2134088858514190522?a=xAasYVXD7eftynX5-ko&s=20",
+			desc: "Gift for a friend.",
+			date_str: "December 2026",
+			tags: ["porkymon", "other_character", "sfw"],
 			hidden: false
 		},
 		{

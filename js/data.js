@@ -3085,6 +3085,18 @@ var data = {
 			hidden: false
 		},
 		{
+			src: ["https://cdn.imgchest.com/files/e1ca3fe634b6.jpg"],
+			thumbnail: "https://cdn.imgchest.com/files/ea2c8f889339.jpg",
+			title: "Inyoni\: \"These other mercenaries are amazing. How do they negotiate their pay so skillfully?\"",
+			artist: "RykerVelkar",
+			artist_url: "https://x.com/RykerVelkarNSFW",
+			art_url: "https://x.com/MrTD2020/status/2136518884962537779?Yg=OcILouelhEezJyP3Zd0&s=20",
+			desc: "",
+			date_str: "December 2026",
+			tags: ["fire_emblem", "other_character", "nsfw"],
+			hidden: false
+		},
+		{
 			src: ["https://cdn.imgchest.com/files/345xc83zkg7.png"],
 			thumbnail: "https://cdn.imgchest.com/files/g4z9c9ra837.png",
 			title: "Larcei & Seliph handjob",
@@ -4618,6 +4630,18 @@ var data = {
 			desc: "",
 			date_str: "March 2026",
 			tags: ["fire_emblem", "selia", "nsfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/76dcb46d3cb6.jpg"],
+			thumbnail: "https://cdn.imgchest.com/files/5c1ce7830ece.jpg",
+			title: "Selia posed with her sword~",
+			artist: "konyak9konnya9",
+			artist_url: "https://x.com/konyak9konnya9",
+			art_url: "https://x.com/MrTalkingDino/status/2134836447123558838?s=20",
+			desc: "",
+			date_str: "December 2026",
+			tags: ["fire_emblem", "selia", "sfw"],
 			hidden: false
 		},
 		{
@@ -8798,6 +8822,18 @@ var data = {
 			hidden: false
 		},
 		{
+			src: ["https://cdn.imgchest.com/files/0e8f1659110b.png", "https://cdn.imgchest.com/files/9480720aa52e.png"],
+			thumbnail: "https://cdn.imgchest.com/files/ebbad3cf77c0.png",
+			title: "Selia mlem 👅",
+			artist: "pylite6",
+			artist_url: "https://x.com/pylite6",
+			art_url: "https://x.com/pylite6/status/2135114215144980739?s=20",
+			desc: "",
+			date_str: "December 2026",
+			tags: ["fire_emblem", "selia", "sfw"],
+			hidden: false
+		},
+		{
 			src: ["https://cdn.imgchest.com/files/e346e2961752.png"],
 			thumbnail: "https://cdn.imgchest.com/files/4650cab3a10f.png",
 			title: "Selia Sprite!",
@@ -10498,6 +10534,18 @@ var data = {
 			art_url: "https://x.com/MrTalkingDino/status/1942976351121928197",
 			desc: "",
 			date_str: "July 2025",
+			tags: ["fire_emblem", "selia", "sfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/b99ebe6c537d.png"],
+			thumbnail: "https://cdn.imgchest.com/files/b753df601e80.png",
+			title: "Selia strikes with a smile! ⚔️",
+			artist: "takai_remedy",
+			artist_url: "https://x.com/takai_remedy",
+			art_url: "https://x.com/MrTalkingDino/status/2137305718709793277?s=20",
+			desc: "",
+			date_str: "December 2026",
 			tags: ["fire_emblem", "selia", "sfw"],
 			hidden: false
 		},

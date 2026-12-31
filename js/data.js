@@ -3289,6 +3289,18 @@ var data = {
 			hidden: false
 		},
 		{
+			src: ["https://cdn.imgchest.com/files/f8d73de60750.png"],
+			thumbnail: "https://cdn.imgchest.com/files/383a3acdc822.png",
+			title: "Supreme Astra in the sheets 🛏️",
+			artist: "Ez is Bloo",
+			artist_url: "https://x.com/ez_is_bloOoO",
+			art_url: "https://x.com/ez_is_bloOoO/status/2138539589384159573?s=20",
+			desc: "",
+			date_str: "December 2026",
+			tags: ["fire_emblem", "ayra", "nsfw"],
+			hidden: false
+		},
+		{
 			src: ["https://cdn.imgchest.com/files/c4476652b1ad.png"],
 			thumbnail: "https://cdn.imgchest.com/files/0a3c2cdd3c90.png",
 			title: "Seliph's shirt is a little too big for Larcei~",
@@ -7814,6 +7826,18 @@ var data = {
 			hidden: false
 		},
 		{
+			src: ["https://cdn.imgchest.com/files/03ec2e556603.png"],
+			thumbnail: "https://cdn.imgchest.com/files/641f5ecd34e8.png",
+			title: "1000 Commissions!",
+			artist: "Nisego",
+			artist_url: "https://x.com/nisegoworks",
+			art_url: null,
+			desc: "",
+			date_str: "December 2026",
+			tags: ["fire_emblem", "larcei", "seliph", "sfw"],
+			hidden: true
+		},
+		{
 			src: ["https://cdn.imgchest.com/files/j7mmcxqjqg7.jpg", "https://cdn.imgchest.com/files/k739crbwbn7.jpg", "https://cdn.imgchest.com/files/w7w6cw6566y.jpg", "https://cdn.imgchest.com/files/wye3cnw6wj4.jpg", "https://cdn.imgchest.com/files/g4z9cpjrjm7.jpg", "https://cdn.imgchest.com/files/e4gdczwew54.jpg", "https://cdn.imgchest.com/files/my8xc6vmvm4.jpg", "https://cdn.imgchest.com/files/345xc5p3pw7.jpg", "https://cdn.imgchest.com/files/84apc8qxqb4.jpg"],
 			thumbnail: "https://cdn.imgchest.com/files/myd5c29pjx4.jpg",
 			title: "Cherie & Elwin's one night together~",
@@ -9710,6 +9734,18 @@ var data = {
 			hidden: false
 		},
 		{
+			src: ["https://cdn.imgchest.com/files/651eb6059951.png", "https://cdn.imgchest.com/files/299de1c54990.png", "https://cdn.imgchest.com/files/26af1e5316f4.png", "https://cdn.imgchest.com/files/f30a8d3bd4e5.png"],
+			thumbnail: "https://cdn.imgchest.com/files/1f5a79b5f770.png",
+			title: "Liberation Army Orgy! 💖",
+			artist: "Sachiko",
+			artist_url: "https://x.com/sachiko2s",
+			art_url: null,
+			desc: "Looks like someone doesn't have a lover for the friend group orgy! 🫵😂",
+			date_str: "December 2026",
+			tags: ["fire_emblem", "larcei", "seliph", "lana", "scathach", "patty", "shannan", "julia", "nsfw"],
+			hidden: true
+		},
+		{
 			src: ["https://cdn.imgchest.com/files/j7kzc6ol837.png", "https://cdn.imgchest.com/files/w7pjcl8jm57.jpeg"],
 			thumbnail: "https://cdn.imgchest.com/files/w7w6cklk9ny.png",
 			title: "Doing something",
@@ -9755,6 +9791,18 @@ var data = {
 			desc: "",
 			date_str: "July 2020",
 			tags: ["fire_emblem", "peri", "other_character", "nsfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/512dbb74ecee.jpg"],
+			thumbnail: "https://cdn.imgchest.com/files/78c97516a138.jpg",
+			title: "It's summer in Australia. 🇦🇺",
+			artist: "Sandi_Icecream",
+			artist_url: "https://x.com/sandi_icecream",
+			art_url: "https://x.com/MrTalkingDino/status/2137703761477001407?s=20",
+			desc: "\(I don't live in Australia\)",
+			date_str: "December 2026",
+			tags: ["fire_emblem", "larcei", "seliph", "sfw"],
 			hidden: false
 		},
 		{

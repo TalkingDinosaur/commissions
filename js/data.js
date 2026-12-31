@@ -7831,11 +7831,11 @@ var data = {
 			title: "1000 Commissions!",
 			artist: "Nisego",
 			artist_url: "https://x.com/nisegoworks",
-			art_url: null,
+			art_url: "https://x.com/MrTalkingDino/status/2138750322059473393?s=20",
 			desc: "",
 			date_str: "December 2026",
 			tags: ["fire_emblem", "larcei", "seliph", "sfw"],
-			hidden: true
+			hidden: false
 		},
 		{
 			src: ["https://cdn.imgchest.com/files/j7mmcxqjqg7.jpg", "https://cdn.imgchest.com/files/k739crbwbn7.jpg", "https://cdn.imgchest.com/files/w7w6cw6566y.jpg", "https://cdn.imgchest.com/files/wye3cnw6wj4.jpg", "https://cdn.imgchest.com/files/g4z9cpjrjm7.jpg", "https://cdn.imgchest.com/files/e4gdczwew54.jpg", "https://cdn.imgchest.com/files/my8xc6vmvm4.jpg", "https://cdn.imgchest.com/files/345xc5p3pw7.jpg", "https://cdn.imgchest.com/files/84apc8qxqb4.jpg"],
@@ -9739,11 +9739,11 @@ var data = {
 			title: "Liberation Army Orgy! 💖",
 			artist: "Sachiko",
 			artist_url: "https://x.com/sachiko2s",
-			art_url: null,
+			art_url: "https://x.com/MrTD2020/status/2138748294788792697?s=20",
 			desc: "Looks like someone doesn't have a lover for the friend group orgy! 🫵😂",
 			date_str: "December 2026",
 			tags: ["fire_emblem", "larcei", "seliph", "lana", "scathach", "patty", "shannan", "julia", "nsfw"],
-			hidden: true
+			hidden: false
 		},
 		{
 			src: ["https://cdn.imgchest.com/files/j7kzc6ol837.png", "https://cdn.imgchest.com/files/w7pjcl8jm57.jpeg"],

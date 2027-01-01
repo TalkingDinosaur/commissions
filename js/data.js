@@ -3495,13 +3495,25 @@ var data = {
 		{
 			src: ["https://cdn.imgchest.com/files/27d7388ed5f5.jpg"],
 			thumbnail: "https://cdn.imgchest.com/files/54f695194cf5.jpg",
-			title: "Innocent tease 😉 ",
+			title: "Innocent tease 😉",
 			artist: "Galibra",
 			artist_url: "https://x.com/CameruptSauvage",
 			art_url: "https://x.com/CameruptSauvage/status/2094922945516777488?s=20",
 			desc: "",
 			date_str: "September 2026",
 			tags: ["fire_emblem", "larcei", "seliph", "sfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/99bbe9e4cf2a.png"],
+			thumbnail: "https://cdn.imgchest.com/files/2717224b6851.png",
+			title: "Selia sittin in the shade 🌳",
+			artist: "gatochu_e",
+			artist_url: "https://x.com/gatochu_e",
+			art_url: "https://x.com/MrTalkingDino/status/2138803337009258566?s=20",
+			desc: "",
+			date_str: "December 2026",
+			tags: ["fire_emblem", "selia", "sfw"],
 			hidden: false
 		},
 		{
@@ -7319,6 +7331,18 @@ var data = {
 			desc: "",
 			date_str: "January 2026",
 			tags: ["fire_emblem", "ayra", "other_character", "nsfw"],
+			hidden: false
+		},
+		{
+			src: ["https://cdn.imgchest.com/files/a8efaf514db2.png", "https://cdn.imgchest.com/files/3a4520dba850.png"],
+			thumbnail: "https://cdn.imgchest.com/files/bacde0b914be.png",
+			title: "Helping Hand~ 🧤",
+			artist: "mocomori",
+			artist_url: "https://x.com/mocomori_",
+			art_url: "https://x.com/MrTD2020/status/2138795186436415898?M5=BBwp1AChaYrbXr97AzA&s=20",
+			desc: "",
+			date_str: "December 2026",
+			tags: ["fire_emblem", "larcei", "seliph", "nsfw"],
 			hidden: false
 		},
 		{

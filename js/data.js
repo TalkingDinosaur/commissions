@@ -6789,7 +6789,7 @@ var data = {
 			artist_url: "https://x.com/Mnejing30",
 			art_url: null,
 			desc: "",
-			date_str: null,
+			date_str: "January 2024",
 			tags: ["fire_emblem", "larcei", "julia", "sfw"],
 			hidden: false
 		},
